@@ -1,0 +1,74 @@
+:root {
+  --bg-dark: #121212;
+  --card-bg: #1e1e24;
+  --primary: #4ecca3;
+  --text-main: #eeeeee;
+  --text-muted: #888888;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  margin: 0;
+}
+.container {
+  width: 90%;
+  max-width: 500px;
+}
+  h1 {
+    text-align: center;
+  }
+  
+  form {
+    display: flex;
+    gap: 10px;
+  }
+  
+  input {
+    flex: 1;
+    padding: 8px;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  li {
+    background: #2a2a35;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    user-select: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+  
+  li span {
+    flex: 1;
+  }
+  
+  .done {
+    text-decoration: line-through;
+    color: gray;
+  }
+  
+  button {
+    margin-left: 5px;
+    cursor: pointer;
+  }.stats {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9em;
+    color: var(text-muted);
+}
